@@ -1,5 +1,5 @@
 {{config(
-    materialized = "table"
+    materialized = "view"
 )}}
 
-Select * from {{source('source', 'dim_date')}}
+Select * from {{source('source', 'dim_date')}} 
