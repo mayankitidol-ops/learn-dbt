@@ -1,0 +1,9 @@
+version: 2
+models:
+  - name: bronze_sales #  Must match the filename of
+    config:
+      materialized: table
+
+  - name: bronze_returns 
+    config:
+      materialized: table

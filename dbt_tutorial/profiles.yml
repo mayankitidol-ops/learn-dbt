@@ -1,0 +1,11 @@
+dbt_tutorial:
+  outputs:
+    dev:
+      catalog: 'dbt_learn '
+      host: dbc-25cb11d8-21ef.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/c87ca506d916bd6e
+      schema: default
+      threads: 1
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      type: databricks
+  target: dev
